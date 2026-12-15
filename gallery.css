@@ -112,3 +112,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
  .direction{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
 @media(max-width:355px){.links{gap:8px;justify-content:space-between}.links a{font-size:12px}.context b{display:none}.control .counter{font-size:11px}.control .prev,.control .next{min-width:44px}}
+
+.control .full{margin-left:clamp(4px,1vw,16px);color:var(--accent)}
+.control .full:focus-visible,.control .full:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:530px){.control a.full{margin-left:0}.control .full svg{display:none}.control .full{padding-inline:4px}.control .home svg{width:17px;height:17px}}
+@media(max-width:360px){.control .home .nowrap{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.control a.home{justify-content:center}}
