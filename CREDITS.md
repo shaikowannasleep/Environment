@@ -12,7 +12,7 @@ Vui lòng xin phép trước khi tái sử dụng ảnh, đoạn phim, tài nguy
 
 ## Thành phần bên thứ ba
 
-Điều kiện trên chỉ áp dụng cho phần gốc của dự án. Quyền theo giấy phép của bên thứ ba không thay đổi. Thư viện và tệp phông chữ của bản dựng 3D không được phân phối trong bộ xem trước này.
+Điều kiện trên chỉ áp dụng cho phần gốc của dự án. Quyền theo giấy phép của bên thứ ba không thay đổi. Thư viện và phông chữ nhúng trong các HTML; giấy phép nằm ở thư mục [notices](notices).
 
 - [Three.js](https://github.com/mrdoob/three.js): MIT, © 2010–2026 three.js authors.
 - [Cormorant](https://github.com/CatharsisFonts/Cormorant): SIL Open Font License 1.1, © 2015 the Cormorant Project Authors.

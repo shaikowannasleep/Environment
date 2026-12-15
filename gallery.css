@@ -117,3 +117,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
 .control .full:focus-visible,.control .full:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:530px){.control a.full{margin-left:0}.control .full svg{display:none}.control .full{padding-inline:4px}.control .home svg{width:17px;height:17px}}
 @media(max-width:360px){.control .home .nowrap{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.control a.home{justify-content:center}}
+/* Gallery is text-only; images live in the README. */
+.feature{height:clamp(150px,14vw,220px)}
+.card figure{display:none}
+.card{border-top:1px solid var(--line);padding-top:12px}
